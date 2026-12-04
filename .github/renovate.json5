@@ -15,7 +15,9 @@
     'dependencies',
   ],
   minimumReleaseAge: '3 days',
-  dependencyDashboardAutoclose: true,
+  dependencyDashboard: {
+    autoclose: true,
+  },
   packageRules: [
     {
       description: 'Require dashboard approval for major updates',
